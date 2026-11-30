@@ -15,7 +15,7 @@ Tips: 1) Hold oil at 175C: cooler soaks grease, hotter burns the outside and lea
 
 def main() -> None:
     # The gate: /output/entry.txt must be UTF-8 text of 1 to 1000
-    # characters, not only white space.
+    # characters, not only white space: the full recipe, ending in "\n".
     text = RECIPE + "\n"
     assert 1 <= len(text) <= 1000 and text.strip(), "recipe out of gate"
     out = Path("/output")
